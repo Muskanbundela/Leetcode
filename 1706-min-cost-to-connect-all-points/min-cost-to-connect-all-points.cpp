@@ -9,8 +9,7 @@ public:
         int n = points.size();
         // PQ -> min heap
         priority_queue<pair<int, int>, vector<pair<int, int>>,
-                       greater<pair<int, int>>>
-            pq;
+                       greater<pair<int, int>>>pq;
 
         vector<bool> mstSet(n, false); // visited
 
