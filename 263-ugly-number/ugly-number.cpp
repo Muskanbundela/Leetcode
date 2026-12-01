@@ -4,22 +4,16 @@ public:
         if (n <= 0) {
             return false;
         }
-        if (n == 1) {
-            return true;
-        }
-
-
-        for (long long i = 2; i  <= n/i; i++) {
-            while (n % i == 0) {
-                if (i > 5) {
-                    return false;
-                }
-                n = n / i;
+        while (n > 1) {
+            if (n % 2 == 0) {
+                n /= 2;
+            } else if (n % 3 == 0) {
+                n /= 3;
+            } else if (n % 5 == 0) {
+                n /= 5;
+            } else {
+                return false;
             }
-        }
-
-        if (n > 1 && n > 5) {
-            return false;
         }
         return true;
     }
