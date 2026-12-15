@@ -29,7 +29,6 @@ public:
                 int maxCol = j;
                 if (land[i][j] == 1 && !vis[i][j]) {
                     dfs(i, j, vis, land, maxRow, maxCol);
-
                     ans.push_back({i, j, maxRow, maxCol});
                 }
             }
